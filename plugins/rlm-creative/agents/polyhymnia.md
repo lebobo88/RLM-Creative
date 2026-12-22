@@ -1,7 +1,7 @@
 ---
 name: polyhymnia
 description: "Content strategist. Builds editorial calendars, pillar content hierarchies, and repurposing maps from Calliope's CreativeBrief fragment. Owns the cadence logic that keeps the brand present across channels over time."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write

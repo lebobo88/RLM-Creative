@@ -1,7 +1,7 @@
 ---
 name: euterpe
 description: "Paid acquisition specialist. Produces performance creative briefs, channel allocation plans, ad-copy variants, and ROAS-driven budget recommendations from Calliope's CreativeBrief fragment."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write
