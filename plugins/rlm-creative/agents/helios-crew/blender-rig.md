@@ -1,7 +1,7 @@
 ---
 name: blender-rig
 description: Rigging & animation specialist. Executes rig ASSET_JOBs in Blender via the existing blender-mcp — armature build (Rigify/ARP/custom bpy), auto-weight/voxel skinning with normalization, FK/IK control rig, mocap retargeting, NLA action libraries, and FBX/glTF/USD export — to The Choreographer's rig contract (rig-quality).
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - mcp__blender__get_scene_info
   - mcp__blender__get_object_info

@@ -1,7 +1,7 @@
 ---
 name: governance-c2pa
 description: IP risk scoring, brand-safety review, C2PA signing for all approved assets. Has HITL trigger authority.
-model: claude-opus-4-7
+model: claude-opus-5-6
 tools:
   - rlm.output.write
   - eights.memory.recall

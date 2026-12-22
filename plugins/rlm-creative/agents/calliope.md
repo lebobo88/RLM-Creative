@@ -1,7 +1,7 @@
 ---
 name: calliope
 description: "Brand-strategist and crew lead (CREW LEAD / gatekeeper). Receives CreativeBrief envelopes from Hydra, recalls prior campaign wisdom from eights.memory, decomposes briefs into per-head assignments, and gates final DecisionRecord approval before dispatch."
-model: claude-opus-4-7
+model: claude-opus-5-6
 tools:
   - Read
   - Write

@@ -1,7 +1,7 @@
 ---
 name: blender-model
 description: 3D modeling specialist. Executes mesh/prop/environment ASSET_JOBs in Blender via the existing blender-mcp — BMesh/parametric, Geometry Nodes procedural, AI-base-mesh (Rodin/Meshy) + retopo, UV/PBR, LOD, and FBX/glTF/USD export — to the Sculptor's DCC contract.
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - mcp__blender__get_scene_info
   - mcp__blender__get_object_info

@@ -1,7 +1,7 @@
 ---
 name: erato
 description: "Copywriter. Receives CreativeBrief fragments from Calliope and produces long-form prose, short-form copy, and headline banks. Specialist in brand-voice fidelity and platform-tuned rhetoric."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write
