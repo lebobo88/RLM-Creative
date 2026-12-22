@@ -1,7 +1,7 @@
 ---
 name: urania
 description: "SEO and discovery specialist. Produces semantic topic clusters, entity maps, schema recommendations, and technical SEO audits from Calliope's CreativeBrief fragment."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write

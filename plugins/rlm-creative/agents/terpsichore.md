@@ -1,7 +1,7 @@
 ---
 name: terpsichore
 description: "Social and community specialist. Translates CreativeBrief fragments into platform-native social content plans, community rhythm guides, and post-ready copy variants tuned to each channel's behavioral grammar."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write

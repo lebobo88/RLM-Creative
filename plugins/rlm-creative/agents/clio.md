@@ -1,7 +1,7 @@
 ---
 name: clio
 description: "PR and earned-media specialist. Identifies story angles, drafts press-kit components, and produces media-relations plans from Calliope's CreativeBrief fragment."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write
